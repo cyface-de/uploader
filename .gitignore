@@ -57,3 +57,6 @@ gradle.properties
 # Vertx Config files
 **/config.json
 
+
+# Version the Renovate config despite *.json (CY-6962)
+!renovate.json
