@@ -41,7 +41,7 @@ buildscript {
 plugins {
   id("eclipse")
   id("idea")
-  id("org.barfuin.gradle.taskinfo").version("2.2.1")
+  id("org.barfuin.gradle.taskinfo").version("3.1.1")
 
   id("maven-publish")
   kotlin("jvm").version("2.4.21")
