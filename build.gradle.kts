@@ -62,7 +62,7 @@ extra["googleApiClientVersion"] = "2.9.2" // transmission protocol
 extra["gradleWrapperVersion"] = "8.14.6"
 
 // Versions of testing dependencies
-extra["junitVersion"] = "5.14.4"
+extra["junitVersion"] = "5.14.5"
 //extra["mockitoVersion"] = "5.2.0"
 extra["hamKrestVersion"] = "1.8.0.1"
 extra["mockitoKotlinVersion"] = "4.1.0"
