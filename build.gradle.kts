@@ -65,7 +65,7 @@ extra["gradleWrapperVersion"] = "8.14.6"
 extra["junitVersion"] = "5.14.4"
 //extra["mockitoVersion"] = "5.2.0"
 extra["hamKrestVersion"] = "1.8.0.1"
-extra["mockitoKotlinVersion"] = "4.1.0"
+extra["mockitoKotlinVersion"] = "6.4.0"
 extra["dokkaVersion"] = "1.9.20"
 extra["detektVersion"] = "1.23.8"
 
