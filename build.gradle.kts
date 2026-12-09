@@ -34,7 +34,7 @@ buildscript {
   dependencies {
     // This is required to configure the dokka base plugin to include images.
     // classpath("<plugin coordinates>:<plugin version>")
-    classpath("org.jetbrains.dokka:dokka-base:1.9.20")
+    classpath("org.jetbrains.dokka:dokka-base:2.3.1")
   }
 }
 
