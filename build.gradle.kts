@@ -49,7 +49,7 @@ plugins {
   // For static code checks
   id("io.gitlab.arturbosch.detekt").version("1.23.8")
   // For Generation of Documentation
-  id("org.jetbrains.dokka").version("1.9.20")
+  id("org.jetbrains.dokka").version("2.3.1")
 
 }
 
