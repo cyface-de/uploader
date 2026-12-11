@@ -58,7 +58,7 @@ version = "0.0.0" // Automatically overwritten by CI
 
 // Versions of dependencies
 extra["slf4jVersion"] = "2.0.20"
-extra["googleApiClientVersion"] = "2.9.2" // transmission protocol
+extra["googleApiClientVersion"] = "2.9.4" // transmission protocol
 extra["gradleWrapperVersion"] = "8.14.6"
 
 // Versions of testing dependencies
